@@ -1,0 +1,24 @@
+{
+ "updated": "2026-12-25 19:44",
+ "source": "AI价网 aiprice.club 首页有货最低价",
+ "prices": {
+  "muse": 0.02,
+  "gpt-plus": 27.75,
+  "gpt-go": 26.0,
+  "gpt-pro-100": 425.0,
+  "gpt-pro-200": 500.0,
+  "gpt-team": 22.0,
+  "claude-pro": 139.0,
+  "claude-free": 1.7,
+  "claude-max-5x": 490.0,
+  "claude-max-20x": 1400.0,
+  "gemini-plus": 25.0,
+  "gemini-pro": 58.8,
+  "gemini-ultra-5x": 360.0,
+  "gemini-ultra-20x": 799.0,
+  "grok-plus": 46.8,
+  "grok-premium": 123.0,
+  "grok-super": 404.0,
+  "cursor": 47.0
+ }
+}
