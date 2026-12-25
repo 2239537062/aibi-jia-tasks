@@ -1,0 +1,34 @@
+name: Daily archive aibi-jia
+
+on:
+  schedule:
+    # Daily at 02:17 UTC (10:17 Asia/Shanghai)
+    - cron: "17 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Fetch AI price comparison page
+        run: |
+          mkdir -p archive
+          stamp="$(date -u +%Y-%m-%d)"
+          curl -fsSL "https://aibi-jia.pages.dev/" -o "archive/${stamp}.html"
+          cp "archive/${stamp}.html" archive/latest.html
+      - name: Commit archive if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add archive
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "Archive aibi-jia page $(date -u +%Y-%m-%d)"
+            git push
+          fi
