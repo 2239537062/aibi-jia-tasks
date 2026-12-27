@@ -21,10 +21,18 @@ button.watch{background:#334155;color:#fff;border:0;border-radius:8px;padding:6p
 
 .hero{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:14px 0}.buy{display:block;background:#1e293b;border:1px solid #334155;border-radius:14px;padding:14px;color:#e2e8f0}.buy b{font-size:15px}.buy .price{font-size:24px}.buy .go{display:inline-block;margin-top:8px;background:#2563eb;color:#fff;padding:8px 14px;border-radius:999px;font-weight:700}.buy .detail{color:#60a5fa;font-size:13px;margin-left:8px}
 @media(max-width:720px){header{padding:22px 14px 14px}h1{font-size:26px}header p{font-size:13px;margin:6px 0}main{padding:8px 12px 40px}h2{margin:20px 0 10px;font-size:18px}.grid{grid-template-columns:repeat(2,1fr);gap:10px}.card{padding:12px}.price{font-size:22px}}
+
+.histgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:12px 0}.hist{background:#1e293b;border:1px solid #334155;border-radius:14px;padding:14px;min-width:0}.hist b{font-size:15px}.hist .hp{font-size:22px;font-weight:700;color:#38bdf8;margin:6px 0}.up{color:#f87171;font-weight:700}.down{color:#4ade80;font-weight:700}.flat{color:#94a3b8;font-weight:700}.histlink{display:inline-block;margin-top:4px;background:#2563eb;color:#fff;padding:9px 16px;border-radius:999px;font-weight:700}
+@media(max-width:720px){.histgrid{grid-template-columns:repeat(2,1fr)}.hist{padding:12px}.hist .hp{font-size:20px}}
 </style></head><body>
-<header><h1>AI比价平台</h1><p>每日价格播报 · 多源比价，全网卡网比价，点进去买<br>数据更新：2026-12-26 15:33（AI价网抓取）· 每天自动更新最低价，抓取失败保留旧价 · 下单前以店铺页面实时价为准</p></header>
+<header><h1>AI比价平台</h1><p>每日价格播报 · 多源比价，全网卡网比价，点进去买<br>数据更新：2026-12-27 13:28（AI价网自动抓取）· 每天自动更新最低价，抓取失败保留旧价 · 下单前以店铺页面实时价为准</p></header>
 <main>
-<h2>今日最低价，点进去买</h2><div class="hero"><div class="buy"><b>Muse 成品号</b><div class="price">¥0.10 起</div><div class="sub">邀请助力¥0.02不是账号</div><a class="go" target="_blank" rel="noopener" href="https://aiprice.club/market/category/muse">点进去买</a><a class="detail" href="plan/muse.html">看价格详情</a></div><div class="buy"><b>ChatGPT Plus</b><div class="price" id="hero-plus">¥30.39 起</div><div class="sub">卡网最低，点进去买</div><a class="go" target="_blank" rel="noopener" href="https://aiprice.club/market/category/gpt-plus">点进去买</a><a class="detail" href="plan/gpt-plus.html">看价格详情</a></div><div class="buy"><b>Claude Pro</b><div class="price">¥139 起</div><div class="sub">官方低价区¥119</div><a class="go" target="_blank" rel="noopener" href="https://aiprice.club/market/category/claude-pro">点进去买</a><a class="detail" href="plan/claude-pro.html">看价格详情</a></div><div class="buy"><b>Gemini Pro</b><div class="price">¥58.8 起</div><div class="sub">卡网最低，点进去买</div><a class="go" target="_blank" rel="noopener" href="https://aiprice.club/market/category/gemini-pro">点进去买</a><a class="detail" href="plan/gemini-pro.html">看价格详情</a></div></div>
+<h2>今日最低价，点进去买</h2><div class="hero"><div class="buy"><b>Muse 成品号</b><div class="price">¥0.10 起</div><div class="sub">邀请助力¥0.02不是账号</div><a class="go" target="_blank" rel="noopener" href="https://aiprice.club/market/category/muse">点进去买</a><a class="detail" href="plan/muse.html">看价格详情</a></div><div class="buy"><b>ChatGPT Plus</b><div class="price" id="hero-plus">¥27.3 起</div><div class="sub">卡网最低，点进去买</div><a class="go" target="_blank" rel="noopener" href="https://aiprice.club/market/category/gpt-plus">点进去买</a><a class="detail" href="plan/gpt-plus.html">看价格详情</a></div><div class="buy"><b>Claude Pro</b><div class="price" id="hero-claude">¥139 起</div><div class="sub">官方低价区¥119</div><a class="go" target="_blank" rel="noopener" href="https://aiprice.club/market/category/claude-pro">点进去买</a><a class="detail" href="plan/claude-pro.html">看价格详情</a></div><div class="buy"><b>Gemini Pro</b><div class="price" id="hero-gemini">¥44.8 起</div><div class="sub">卡网最低，点进去买</div><a class="go" target="_blank" rel="noopener" href="https://aiprice.club/market/category/gemini-pro">点进去买</a><a class="detail" href="plan/gemini-pro.html">看价格详情</a></div></div>
+<h2>历史价格对比：最近涨了还是跌了</h2>
+<div class="card"><div class="sub" id="hist-note">按每天自动记录的卡网最低价对比，旧价到新价、涨跌多少都写清楚。Muse这一项是邀请助力价，不是账号。</div>
+<div class="histgrid" id="histgrid"></div>
+<a class="histlink" href="changelog.html">看完整价格变动日志</a>
+<div class="sub" style="margin-top:8px">18个套餐都能查，只看降价也可以筛选。</div></div>
 <h2>今日低价推荐</h2><div class="grid">
 <div class="card"><div class="name">Muse 成品号</div><div class="price">¥0.10 起</div><div class="sub">次抛号，只保首登，买来玩玩/备用</div></div>
 <div class="card"><div class="name">Muse 邀请助力</div><div class="price">¥0.02 起</div><div class="sub">不是账号！给已有账号加额度</div></div>
@@ -50,7 +58,6 @@ button.watch{background:#334155;color:#fff;border:0;border-radius:8px;padding:6p
 <h2>去其他网站再对比一下</h2><p class="sub">输入套餐名，点下面按钮去其他比价网站看报价。AI价网会直接打开对应套餐页；AI号探、查AI价打开后在页面顶部搜索框输入套餐名即可。</p><div class="toolbar"><input id="sq" value="Muse" placeholder="输入套餐名，如 Plus / Claude" oninput="go()"><button class="chip on" onclick="go()">生成对比链接</button></div><div id="links" class="links"></div>
 <h2>价格来源</h2><div class="links"><a href="https://aiprice.club/">AI价网</a><a href="https://www.aihaotan.com/">AI号探</a><a href="https://chaaijia.com/">查AI价</a><a href="https://priceai.club/">PriceAI（与AI价网同源）</a><a href="https://tokenprice.cc/">TokenPrice</a></div>
 <h2>买前避坑提醒</h2><div class="warn">下单前先查曝光台。示例记录：牛马小铺，付款后不发货并拉黑（2026-09-12，AI号探曝光）。便宜成品号多为次抛，封号不赔；登录用稳定 IP，不要频繁切节点，不要绑定 Facebook / Instagram。</div>
-<h2>价格变动日志</h2><div class="card"><div class="sub">18个套餐最低价每天自动记录，涨了跌了、旧价新价都写清楚。</div><p><a href="changelog.html"><b>看价格变动日志：最近谁降价了 →</b></a></p></div>
 <h2>降价提醒</h2><div class="member"><b>价格提醒</b>：跌到目标价邮件通知<br><b>补货提醒</b>：便宜店铺补货立刻知道<br><b>历史价格曲线</b>：看清是不是低点再下手<br><a href="mailto:voidwu@duck.com?subject=AI比价平台会员候补">邮件留联系方式，上线通知你</a></div>
 <h2>AI圈信息差（2026-12-25更新）</h2><div class="grid">
 <div class="card"><div class="name">免费Token</div><div class="sub">Groq免费档主力模型每天20万token，不用绑卡；OpenRouter带:free的模型免费，未买额度每天50次；Gemini Flash-Lite每天约500次；Cloudflare Workers AI每天10000 Neurons。额度以各平台控制台为准。</div></div>
@@ -64,7 +71,7 @@ button.watch{background:#334155;color:#fff;border:0;border-radius:8px;padding:6p
 </main><h2>热门套餐价格查询</h2><div class="links"><a href="plan/muse.html">Muse（邀请/成品号）多少钱/价格</a><a href="plan/gpt-plus.html">ChatGPT Plus多少钱/价格</a><a href="plan/gpt-go.html">ChatGPT Go多少钱/价格</a><a href="plan/gpt-pro-100.html">ChatGPT Pro $100多少钱/价格</a><a href="plan/gpt-pro-200.html">ChatGPT Pro $200多少钱/价格</a><a href="plan/gpt-team.html">ChatGPT Team 车位多少钱/价格</a><a href="plan/claude-pro.html">Claude Pro多少钱/价格</a><a href="plan/claude-free.html">Claude Free 普号多少钱/价格</a><a href="plan/claude-max-5x.html">Claude Max 5x多少钱/价格</a><a href="plan/claude-max-20x.html">Claude Max 20x多少钱/价格</a><a href="plan/gemini-plus.html">Gemini Plus多少钱/价格</a><a href="plan/gemini-pro.html">Gemini Pro多少钱/价格</a><a href="plan/gemini-ultra-5x.html">Gemini Ultra 5x多少钱/价格</a><a href="plan/gemini-ultra-20x.html">Gemini Ultra 20x多少钱/价格</a><a href="plan/grok-plus.html">Grok Plus多少钱/价格</a><a href="plan/grok-premium.html">SuperGrok Premium多少钱/价格</a><a href="plan/grok-super.html">Grok Super多少钱/价格</a><a href="plan/cursor.html">Cursor Pro多少钱/价格</a></div>
 <div class="card"><p class="sub">ChatGPT Plus多少钱？Claude Pro价格多少？Muse账号价格多少？Gemini Pro多少钱？本站聚合全网卡网报价，每日更新最低价、中位价、店铺数和官方低价区对比，哪个便宜看哪个，点进去店铺下单。买前看质保天数、是否独享，便宜离谱的先想想为什么。价格为2026-12-25快照，实时价以来源站为准。</p></div><footer>AI比价平台 · 只做价格聚合，不卖账号、不经手付款、不担保店铺<br>目前无赞助置顶、无返佣链接 · 价格实时变动，以商家页面为准 · 不要把密码和验证码发给商家</footer>
 <script>
-const P=[["Muse（邀请/成品号）", "Muse", 29.9, 7, 325, 1613, null, null, 0.1, 0.02, 88, "https://aiprice.club/market/category/muse"], ["ChatGPT Plus", "ChatGPT", 27.75, 108, 1227, 13623, 104, "菲律宾", 20.59, null, 20.77, "https://aiprice.club/market/category/gpt-plus"], ["ChatGPT Go", "ChatGPT", 26.0, 35, 474, 1561, 27.31, "印度尼西亚", 26.99, null, 26.88, "https://aiprice.club/market/category/gpt-go"], ["ChatGPT Pro $100", "ChatGPT", 425.0, 660, 949, 6271, 572, "墨西哥", 425, null, 466, "https://aiprice.club/market/category/gpt-pro-100"], ["ChatGPT Pro $200", "ChatGPT", 500.0, 1099, 938, 6045, 1044, "菲律宾", 500, null, 590, "https://aiprice.club/market/category/gpt-pro-200"], ["ChatGPT Team 车位", "ChatGPT", 22.0, 80, 295, 1349, null, null, 17.9, null, 53, "https://aiprice.club/market/category/gpt-team"], ["Claude Pro", "Claude", 139.0, 180, 311, 1352, 119, "巴基斯坦", 145, null, 140, "https://aiprice.club/market/category/claude-pro"], ["Claude Free 普号", "Claude", 1.7, 4.21, 189, 546, null, null, 1.7, null, null, "https://aiprice.club/market/category/claude-free"], ["Claude Max 5x", "Claude", 490.0, 888, 322, 1067, 653, "巴西", 490, null, 490, "https://aiprice.club/market/category/claude-max-5x"], ["Claude Max 20x", "Claude", 1400.0, 1809, 268, 1010, 1306, "巴西", 1170, null, 1400, "https://aiprice.club/market/category/claude-max-20x"], ["Gemini Plus", "Gemini", 25.0, 42, 116, 258, 29.67, "巴西", 54, null, 35, "https://aiprice.club/market/category/gemini-plus"], ["Gemini Pro", "Gemini", 58.8, 135, 514, 2203, 115, "巴西", 51.45, null, 69, "https://aiprice.club/market/category/gemini-pro"], ["Gemini Ultra 5x", "Gemini", 360.0, 684, 378, 1636, 671, "格鲁吉亚", 400, null, 400, "https://aiprice.club/market/category/gemini-ultra-5x"], ["Gemini Ultra 20x", "Gemini", 799.0, 1390, 331, 1314, 1243, "菲律宾", 799, null, 799, "https://aiprice.club/market/category/gemini-ultra-20x"], ["Grok Plus", "Grok", 46.8, 62, 336, 890, 53.69, "美国", 46.8, null, 50, "https://aiprice.club/market/category/grok-plus"], ["SuperGrok Premium", "Grok", 123.0, 225, 289, 747, 169, "土耳其", 185, null, 123, "https://aiprice.club/market/category/grok-premium"], ["Grok Super", "Grok", 404.0, 726, 246, 575, 602, "加拿大", 750, null, 404, "https://aiprice.club/market/category/grok-super"], ["Cursor Pro", "Cursor", 47.0, 131, 115, 355, null, null, 93.6, null, 66.9, "https://aiprice.club/market/category/cursor"]];let plat='全部';
+const P=[["Muse（邀请/成品号）", "Muse", 0.02, 7, 325, 1613, null, null, 0.1, 0.02, 88, "https://aiprice.club/market/category/muse"], ["ChatGPT Plus", "ChatGPT", 27.3, 108, 1227, 13623, 104, "菲律宾", 20.59, null, 20.77, "https://aiprice.club/market/category/gpt-plus"], ["ChatGPT Go", "ChatGPT", 26.0, 35, 474, 1561, 27.31, "印度尼西亚", 26.99, null, 26.88, "https://aiprice.club/market/category/gpt-go"], ["ChatGPT Pro $100", "ChatGPT", 400.0, 660, 949, 6271, 572, "墨西哥", 425, null, 466, "https://aiprice.club/market/category/gpt-pro-100"], ["ChatGPT Pro $200", "ChatGPT", 500.0, 1099, 938, 6045, 1044, "菲律宾", 500, null, 590, "https://aiprice.club/market/category/gpt-pro-200"], ["ChatGPT Team 车位", "ChatGPT", 19.35, 80, 295, 1349, null, null, 17.9, null, 53, "https://aiprice.club/market/category/gpt-team"], ["Claude Pro", "Claude", 139.0, 180, 311, 1352, 119, "巴基斯坦", 145, null, 140, "https://aiprice.club/market/category/claude-pro"], ["Claude Free 普号", "Claude", 1.7, 4.21, 189, 546, null, null, 1.7, null, null, "https://aiprice.club/market/category/claude-free"], ["Claude Max 5x", "Claude", 490.0, 888, 322, 1067, 653, "巴西", 490, null, 490, "https://aiprice.club/market/category/claude-max-5x"], ["Claude Max 20x", "Claude", 1168.0, 1809, 268, 1010, 1306, "巴西", 1170, null, 1400, "https://aiprice.club/market/category/claude-max-20x"], ["Gemini Plus", "Gemini", 25.0, 42, 116, 258, 29.67, "巴西", 54, null, 35, "https://aiprice.club/market/category/gemini-plus"], ["Gemini Pro", "Gemini", 44.8, 135, 514, 2203, 115, "巴西", 51.45, null, 69, "https://aiprice.club/market/category/gemini-pro"], ["Gemini Ultra 5x", "Gemini", 358.0, 684, 378, 1636, 671, "格鲁吉亚", 400, null, 400, "https://aiprice.club/market/category/gemini-ultra-5x"], ["Gemini Ultra 20x", "Gemini", 560.0, 1390, 331, 1314, 1243, "菲律宾", 799, null, 799, "https://aiprice.club/market/category/gemini-ultra-20x"], ["Grok Plus", "Grok", 49.0, 62, 336, 890, 53.69, "美国", 46.8, null, 50, "https://aiprice.club/market/category/grok-plus"], ["SuperGrok Premium", "Grok", 130.0, 225, 289, 747, 169, "土耳其", 185, null, 123, "https://aiprice.club/market/category/grok-premium"], ["Grok Super", "Grok", 404.0, 726, 246, 575, 602, "加拿大", 750, null, 404, "https://aiprice.club/market/category/grok-super"], ["Cursor Pro", "Cursor", 29.0, 131, 115, 355, null, null, 93.6, null, 66.9, "https://aiprice.club/market/category/cursor"]];let plat='全部';
 const plats=['全部',...new Set(P.map(x=>x[1]))];
 document.getElementById('chips').innerHTML=plats.map(p=>`<button class="chip ${p==plat?'on':''}" onclick="plat='${p}';render()">${p}</button>`).join('');
 function fmt(v){return v==null?'—':'¥'+v}
@@ -83,8 +90,67 @@ function showWatch(){let w=JSON.parse(localStorage.getItem('watch')||'{}');let k
 function unwatch(k){let w=JSON.parse(localStorage.getItem('watch')||'{}');delete w[k];localStorage.setItem('watch',JSON.stringify(w));render()}
 function go(){let v=document.getElementById('sq').value.trim().toLowerCase();let hit=P.find(x=>(x[0]+' '+x[1]).toLowerCase().includes(v)&&v)||P.find(x=>v&&v.includes(x[1].toLowerCase()));let ai=hit?hit[11]:'https://aiprice.club/';let label=hit?('AI价网看 '+hit[0]+' 报价'):'AI价网看全部报价';document.getElementById('links').innerHTML=`<a target="_blank" rel="noopener" href="${ai}">${label}</a><a target="_blank" rel="noopener" href="https://www.aihaotan.com/">AI号探（打开后顶部搜索）</a><a target="_blank" rel="noopener" href="https://chaaijia.com/">查AI价（打开后找对应套餐）</a>`}
 render();go();
-// 自动价格: GitHub Actions每日抓AI价网提交prices.json; 失败保留内嵌旧价
-const EMBEDDED_UPDATED='2026-12-26 15:33';fetch('https://raw.githubusercontent.com/2239537062/aibi-jia-tasks/main/prices.json?t='+Date.now()).then(r=>r.ok?r.json():null).then(d=>{if(!d||!d.prices||(d.updated&&d.updated<EMBEDDED_UPDATED))return;P.forEach(x=>{let s=(x[11]||'').split('/').pop();if(d.prices[s]!=null)x[2]=d.prices[s]});let h=document.querySelector('header p');if(h&&d.updated)h.innerHTML=h.innerHTML.replace(/数据更新：[^·]*/,'数据更新：'+d.updated+'（AI价网自动抓取）');let hp=document.getElementById('hero-plus');if(hp&&d.prices['gpt-plus']!=null)hp.textContent='¥'+d.prices['gpt-plus']+' 起';render()}).catch(()=>{});
+// 自动价格+历史预览统一更新: 内嵌兜底为已知最新快照2026-12-27 13:28(GitHub raw核实);
+// fetch prices/history 任一成功都走 applySnapshot 同时更新页眉/首屏/表格/历史预览;
+// 只接受 updated >= 当前已显示时间的数据, 旧数据(内嵌或迟到fetch)永不覆盖新数据; 全失败保留内嵌最新快照。
+const EMBEDDED_UPDATED='2026-12-27 13:28';
+let CURRENT_UPDATED=EMBEDDED_UPDATED;
+let HIST_SNAPS=[{"updated": "2026-12-25 19:44", "source": "AI价网 aiprice.club 首页有货最低价", "prices": {"muse": 0.02, "gpt-plus": 27.75, "gpt-go": 26.0, "gpt-pro-100": 425.0, "gpt-pro-200": 500.0, "gpt-team": 22.0, "claude-pro": 139.0, "claude-free": 1.7, "claude-max-5x": 490.0, "claude-max-20x": 1400.0, "gemini-plus": 25.0, "gemini-pro": 58.8, "gemini-ultra-5x": 360.0, "gemini-ultra-20x": 799.0, "grok-plus": 46.8, "grok-premium": 123.0, "grok-super": 404.0, "cursor": 47.0}}, {"updated": "2026-12-25 19:50", "source": "AI价网 aiprice.club 首页有货最低价", "prices": {"muse": 0.02, "gpt-plus": 28.0, "gpt-go": 26.0, "gpt-pro-100": 425.0, "gpt-pro-200": 500.0, "gpt-team": 22.0, "claude-pro": 139.0, "claude-free": 1.7, "claude-max-5x": 490.0, "claude-max-20x": 1400.0, "gemini-plus": 25.0, "gemini-pro": 58.8, "gemini-ultra-5x": 360.0, "gemini-ultra-20x": 799.0, "grok-plus": 46.8, "grok-premium": 123.0, "grok-super": 404.0, "cursor": 47.0}}, {"updated": "2026-12-26 15:21", "source": "AI价网 aiprice.club 首页有货最低价", "prices": {"muse": 0.02, "gpt-plus": 30.39, "gpt-go": 26.0, "gpt-pro-100": 425.0, "gpt-pro-200": 500.0, "gpt-team": 21.0, "claude-pro": 139.0, "claude-free": 1.7, "claude-max-5x": 490.0, "claude-max-20x": 1400.0, "gemini-plus": 25.0, "gemini-pro": 58.8, "gemini-ultra-5x": 358.0, "gemini-ultra-20x": 799.0, "grok-plus": 46.8, "grok-premium": 130.0, "grok-super": 404.0, "cursor": 29.9}}, {"updated": "2026-12-26 15:33", "source": "AI价网 aiprice.club 首页有货最低价", "prices": {"muse": 0.02, "gpt-plus": 30.39, "gpt-go": 26.0, "gpt-pro-100": 425.0, "gpt-pro-200": 500.0, "gpt-team": 21.0, "claude-pro": 139.0, "claude-free": 1.7, "claude-max-5x": 490.0, "claude-max-20x": 1400.0, "gemini-plus": 25.0, "gemini-pro": 58.8, "gemini-ultra-5x": 358.0, "gemini-ultra-20x": 799.0, "grok-plus": 46.8, "grok-premium": 130.0, "grok-super": 404.0, "cursor": 29.9}}, {"updated": "2026-12-27 13:28", "source": "AI价网 aiprice.club 首页有货最低价", "prices": {"muse": 0.02, "gpt-plus": 27.3, "gpt-go": 26.0, "gpt-pro-100": 400.0, "gpt-pro-200": 500.0, "gpt-team": 19.35, "claude-pro": 139.0, "claude-free": 1.7, "claude-max-5x": 490.0, "claude-max-20x": 1168.0, "gemini-plus": 25.0, "gemini-pro": 44.8, "gemini-ultra-5x": 358.0, "gemini-ultra-20x": 560.0, "grok-plus": 49.0, "grok-premium": 130.0, "grok-super": 404.0, "cursor": 29.0}}];
+const HIST_PLANS=[['muse','Muse 邀请助力'],['gpt-plus','ChatGPT Plus'],['claude-pro','Claude Pro'],['gemini-pro','Gemini Pro']];
+function histFmt(v){return '¥'+(Math.round(v*100)/100)}
+function renderHist(){
+ let el=document.getElementById('histgrid');if(!el||!HIST_SNAPS.length)return;
+ let last=HIST_SNAPS[HIST_SNAPS.length-1];
+ el.innerHTML=HIST_PLANS.map(function(pair){
+  let slug=pair[0],name=pair[1],cur=last.prices[slug];if(cur==null)return '';
+  let prev=null;for(let i=HIST_SNAPS.length-2;i>=0;i--){if(HIST_SNAPS[i].prices[slug]!=null&&HIST_SNAPS[i].prices[slug]!==cur){prev=HIST_SNAPS[i];break}}
+  let line,cls;
+  if(!prev){line='最近没变';cls='flat'}
+  else{let old=prev.prices[slug],diff=Math.round((cur-old)*100)/100,pct=old?Math.round(diff/old*1000)/10:0;
+   line=(diff<0?'降 ':'涨 ')+histFmt(Math.abs(diff))+'（'+(pct>0?'+':'')+pct+'%）<br><span class="sub">'+histFmt(old)+' 到 '+histFmt(cur)+'</span>';cls=diff<0?'down':'up'}
+  return '<div class="hist"><b>'+name+'</b><div class="hp">'+histFmt(cur)+' 起</div><div class="'+cls+'">'+line+'</div></div>';
+ }).join('');
+ let note=document.getElementById('hist-note');
+ if(note)note.textContent='对比到 '+last.updated+' 的自动记录（来源：AI价网首页有货最低价）。Muse这一项是邀请助力价，不是账号；成品号价格看上方。';
+}
+function applySnapshot(updated,priceMap,snapshots){
+ if(!updated||!priceMap||updated<CURRENT_UPDATED)return false;
+ if(snapshots&&snapshots.length){
+  let sorted=snapshots.slice().sort((a,b)=>a.updated<b.updated?-1:1);
+  if(sorted[sorted.length-1].updated>=HIST_SNAPS[HIST_SNAPS.length-1].updated)HIST_SNAPS=sorted;
+ }else if(updated>HIST_SNAPS[HIST_SNAPS.length-1].updated){
+  HIST_SNAPS=HIST_SNAPS.concat([{updated:updated,prices:priceMap}]);
+ }else if(updated===HIST_SNAPS[HIST_SNAPS.length-1].updated){
+  HIST_SNAPS=HIST_SNAPS.slice(0,-1).concat([{updated:updated,prices:priceMap}]);
+ }
+ P.forEach(x=>{let s=(x[11]||'').split('/').pop();if(priceMap[s]!=null)x[2]=priceMap[s]});
+ let h=document.querySelector('header p');
+ if(h)h.innerHTML=h.innerHTML.replace(/数据更新：[^·]*/,'数据更新：'+updated+'（AI价网自动抓取）');
+ // 首屏: Muse成品号是人工价(邀请助力0.02不是账号)不覆盖; 其余三张跟抓价走
+ [['hero-plus','gpt-plus'],['hero-claude','claude-pro'],['hero-gemini','gemini-pro']].forEach(function(pair){
+  let el=document.getElementById(pair[0]);if(el&&priceMap[pair[1]]!=null)el.textContent='¥'+priceMap[pair[1]]+' 起';
+ });
+ CURRENT_UPDATED=updated;
+ render();renderHist();
+ return true;
+}
+renderHist();
+(function(){
+ let bust='?t='+Date.now();
+ let getJson=u=>fetch(u,{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()});
+ Promise.allSettled([
+  getJson('https://raw.githubusercontent.com/2239537062/aibi-jia-tasks/main/history.json'+bust),
+  getJson('https://raw.githubusercontent.com/2239537062/aibi-jia-tasks/main/prices.json'+bust)
+ ]).then(function(res){
+  let histD=res[0].status==='fulfilled'?res[0].value:null;
+  let priceD=res[1].status==='fulfilled'?res[1].value:null;
+  // 先旧后新依次套用, applySnapshot 的时间守卫保证旧的覆盖不了新的
+  let cands=[];
+  if(histD&&histD.snapshots&&histD.snapshots.length){let last=histD.snapshots[histD.snapshots.length-1];cands.push([last.updated,last.prices,histD.snapshots])}
+  if(priceD&&priceD.prices)cands.push([priceD.updated,priceD.prices,null]);
+  cands.sort((a,b)=>a[0]<b[0]?-1:1).forEach(c=>applySnapshot(c[0],c[1],c[2]));
+ }).catch(()=>{});
+})();
 </script><!-- 无感访客统计: 不显示任何界面,不收集IP/个人信息。总量以Cloudflare Web Analytics为准(已自动启用,可看访问量/地区/来源/设备,不提供IP明细);下方仅作本地埋点+免费计数备份,每会话计1次,失败静默。 -->
 <script>
 (function(){try{
