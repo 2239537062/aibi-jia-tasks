@@ -1,6 +1,6 @@
 name: Daily prices
 on:
-  schedule: [{cron: "17 2 * * *"}]  # 10:17 Beijing
+  schedule: [{cron: "17 2 * * *"}, {cron: "47 3 * * *"}, {cron: "17 12 * * *"}]  # 10:17/11:47/20:17 Beijing, redundant (GitHub may drop schedules)
   workflow_dispatch:
 permissions: {contents: write}
 jobs:
@@ -12,6 +12,6 @@ jobs:
       - run: |
           git config user.name github-actions[bot]
           git config user.email github-actions[bot]@users.noreply.github.com
-          git add prices.json
+          git add prices.json history.json
           git diff --cached --quiet || git commit -m "prices $(date -u +%F)"
           git push
