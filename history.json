@@ -168,6 +168,30 @@
     "grok-super": 404.0,
     "cursor": 29.0
    }
+  },
+  {
+   "updated": "2026-12-28 17:50",
+   "source": "AI价网 aiprice.club 首页有货最低价",
+   "prices": {
+    "muse": 0.02,
+    "gpt-plus": 24.11,
+    "gpt-go": 26.0,
+    "gpt-pro-100": 425.0,
+    "gpt-pro-200": 500.0,
+    "gpt-team": 13.68,
+    "claude-pro": 139.0,
+    "claude-free": 1.7,
+    "claude-max-5x": 490.0,
+    "claude-max-20x": 1400.0,
+    "gemini-plus": 20.5,
+    "gemini-pro": 32.0,
+    "gemini-ultra-5x": 344.0,
+    "gemini-ultra-20x": 700.0,
+    "grok-plus": 46.8,
+    "grok-premium": 134.0,
+    "grok-super": 404.0,
+    "cursor": 29.0
+   }
   }
  ]
 }
