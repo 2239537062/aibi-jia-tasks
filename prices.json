@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 17:28",
+ "updated": "2026-12-31 19:35",
  "source": "AI价网 aiprice.club 首页有货最低价（gpt-plus逐店核对，剔除美元标价店铺）",
  "prices": {
   "muse": 0.02,
@@ -15,8 +15,8 @@
   "gemini-plus": 14.7,
   "gemini-pro": 30.0,
   "gemini-ultra-5x": 220.0,
-  "gemini-ultra-20x": 298.0,
-  "grok-plus": 38.8,
+  "gemini-ultra-20x": 280.0,
+  "grok-plus": 46.8,
   "grok-premium": 134.0,
   "grok-super": 402.0,
   "cursor": 25.0
