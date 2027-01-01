@@ -1,9 +1,9 @@
 {
- "updated": "2027-01-01 17:48",
+ "updated": "2027-01-01 19:51",
  "source": "AI价网 aiprice.club 首页有货最低价（gpt-plus逐店核对，剔除美元标价店铺）",
  "prices": {
   "muse": 0.02,
-  "gpt-plus": 21.8,
+  "gpt-plus": 21.38,
   "gpt-go": 26.0,
   "gpt-pro-100": 425.0,
   "gpt-pro-200": 500.0,
@@ -14,7 +14,7 @@
   "claude-max-20x": 1400.0,
   "gemini-plus": 14.7,
   "gemini-pro": 30.0,
-  "gemini-ultra-5x": 195.0,
+  "gemini-ultra-5x": 180.0,
   "gemini-ultra-20x": 280.0,
   "grok-plus": 46.8,
   "grok-premium": 134.0,
